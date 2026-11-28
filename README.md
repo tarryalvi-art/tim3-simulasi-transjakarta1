@@ -82,3 +82,32 @@ MinHeap merupakan inti dari proses pengurutan armada berdasarkan ETA (Estimated 
 ---
 
 ## 5. Anggota 5 – Armada
+**Branch:** `tim3/feat-armada`
+
+### Kode yang Ditampilkan
+- Kelas `FleetBus`, yang memiliki atribut:
+  - Jarak tempuh.
+  - Kecepatan rata-rata.
+  - Jam keberangkatan.
+  - Delay (keterlambatan).
+- Fungsi `hitung_eta`.
+- Fungsi `update_delay` pada `schedule.py`, yang memanggil `MinHeap` untuk melakukan pengurutan ulang jadwal armada.
+
+### Alasan Pemilihan
+Perhitungan ETA dan pembaruan delay merupakan bagian utama dari sistem penjadwalan dinamis. Modul ini menghubungkan data armada dengan struktur data MinHeap untuk menghasilkan urutan jadwal berdasarkan estimasi waktu kedatangan.
+
+### Pelengkap Slide
+- Diagram rumus perhitungan ETA.
+
+---
+
+## Catatan untuk Presentasi
+
+Setiap anggota diharapkan:
+1. Menampilkan kode inti sesuai dengan pembagian tugas masing-masing.
+2. Menjelaskan fungsi dan cara kerja algoritma atau struktur data yang digunakan.
+3. Menunjukkan hasil implementasi melalui screenshot atau visualisasi.
+4. Menjelaskan hubungan modul yang dikerjakan dengan keseluruhan sistem.
+5. Menghindari penayangan kode yang terlalu panjang dan tidak berkaitan langsung dengan inti implementasi.
+
+**Tujuan utama:** Memastikan setiap anggota dapat menjelaskan implementasi, konsep struktur data dan algoritma, serta kontribusi modulnya terhadap sistem transportasi secara keseluruhan.
