@@ -1,7 +1,13 @@
-from schedule import FleetBus  # Anggota 5
-from min_heap import MinHeap  # Anggota 4
-from traversal import cari_koridor_halte  # Anggota 3 (BFS)
-from zone_tree import bangun_tree_transjakarta_default  # Anggota 2 (Multi-way Tree)
+try:
+    from schedule import FleetBus  # Anggota 5
+    from min_heap import MinHeap  # Anggota 4
+    from data_bfs import cari_koridor_halte  # Anggota 3 (BFS)
+    from zone_tree import bangun_tree_transjakarta_default  # Anggota 2 (Multi-way Tree)
+except ImportError:
+    from src.schedule import FleetBus
+    from src.min_heap import MinHeap
+    from src.data_bfs import cari_koridor_halte
+    from src.zone_tree import bangun_tree_transjakarta_default
 
 
 def tandai_induk(node, koridor=None):
